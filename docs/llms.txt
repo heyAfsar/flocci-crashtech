@@ -1,0 +1,23 @@
+# CrashTech
+
+> Developer media built to be read by humans and cited by machines.
+
+- Live App: https://crashtech.in
+- Documentation: https://heyafsar.github.io/flocci-crashtech/
+- Ecosystem: https://flocci.in
+- Plans & Credits: https://account.flocci.in/plans
+
+## Overview
+CrashTech is Flocci's AI-native developer media platform. It combines deeply researched software engineering articles with instant full-text and catalog-grounded AI search, a collaborative contributor studio (/studio/), and a self-serve viewable-CPM developer ad portal (/portal/).
+
+## Key Capabilities
+- Structured engineering articles with TLDR blocks, callouts, do/don't comparisons, and numbered citations
+- Hybrid instant full-text search and Flocci Intelligence Smart Search answers
+- Offline-resilient reading, /saved/ bookmarks, and queued engagement sync
+- Native AI retrieval artifacts: llms.txt, ai-discovery.json, JSON-LD, RSS, and sitemaps
+- Contributor studio (/studio/) with permanent handles, co-author invites, and editorial review
+- Self-serve advertiser portal (/portal/) with context-scored targeting billed per 1,000 viewable impressions
+
+## Pricing
+- Free for all readers and contributors.
+- Self-serve advertisers pay per 1,000 viewable impressions using prepaid Flocci credits (1,000-credit founder gift + 500 free monthly credits at https://account.flocci.in/plans).
